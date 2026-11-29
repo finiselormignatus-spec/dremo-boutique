@@ -5,7 +5,7 @@ import { useLocalState, softSpring } from "../lib/store.js";
 import { SectionHead } from "./Collections.jsx";
 
 const CHANNELS = [
-  { icon: WhatsappLogo, label: "WhatsApp", hint: "+233557607277", href: "https://wa.me/233557607277" },
+  { icon: WhatsappLogo, label: "+233557607277", hint: "0557607277", href: "https://wa.me/233557607277?text=Hi%20Dremo%20Boutique!" },
   { icon: InstagramLogo, label: "Add Instagram", hint: "Add your handle" },
   { icon: Envelope, label: "Add email", hint: "Add your address" },
 ];
