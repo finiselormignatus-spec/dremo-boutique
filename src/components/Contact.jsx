@@ -5,7 +5,7 @@ import { useLocalState, softSpring } from "../lib/store.js";
 import { SectionHead } from "./Collections.jsx";
 
 const CHANNELS = [
-  { icon: WhatsappLogo, label: "Add WhatsApp", hint: "Add your number" },
+  { icon: WhatsappLogo, label: "WhatsApp", hint: "+233557607277", href: "https://wa.me/233557607277" },
   { icon: InstagramLogo, label: "Add Instagram", hint: "Add your handle" },
   { icon: Envelope, label: "Add email", hint: "Add your address" },
 ];
@@ -41,7 +41,7 @@ export default function Contact() {
               viewport={{ once: true }}
               transition={{ type: "spring", stiffness: 220, damping: 26, delay: i * 0.07 }}
             >
-              <a href="#contact" className="flex items-center gap-4 rounded-2xl bg-paper p-5 shadow-soft transition-transform active:scale-[0.98] hover:-translate-y-0.5">
+              <a href={c.href ?? "#contact"} {...(c.href ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="flex items-center gap-4 rounded-2xl bg-paper p-5 shadow-soft transition-transform active:scale-[0.98] hover:-translate-y-0.5">
                 <span className="grid h-11 w-11 place-items-center rounded-full bg-canvas">
                   <c.icon size={22} />
                 </span>
