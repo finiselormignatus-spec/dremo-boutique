@@ -1,13 +1,14 @@
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { WhatsappLogo, InstagramLogo, Envelope, ArrowRight, Check } from "@phosphor-icons/react";
+import { WhatsappLogo, InstagramLogo, TiktokLogo, Envelope, ArrowRight, Check } from "@phosphor-icons/react";
 import { useLocalState, softSpring } from "../lib/store.js";
 import { SectionHead } from "./Collections.jsx";
 
 const CHANNELS = [
   { icon: WhatsappLogo, label: "WhatsApp: +233557607277", hint: "0557607277", href: "https://wa.me/233557607277" },
-  { icon: InstagramLogo, label: "Add Instagram", hint: "Add your handle" },
-  { icon: Envelope, label: "Add email", hint: "Add your address" },
+  { icon: TiktokLogo, label: "TikTok: @bigg_dremo", hint: "@bigg_dremo", href: "https://www.tiktok.com/@bigg_dremo" },
+  { icon: InstagramLogo, label: "Instagram: @BIGGES_DREMO", hint: "@BIGGES_DREMO", href: "https://www.instagram.com/BIGGES_DREMO" },
+  { icon: Envelope, label: "Email: finiselormignatus@gmail.com", hint: "finiselormignatus@gmail.com", href: "mailto:finiselormignatus@gmail.com" },
 ];
 
 export default function Contact() {
