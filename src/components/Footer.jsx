@@ -1,6 +1,11 @@
 import { BRAND } from "../lib/store.js";
 
-const SOCIALS = ["Instagram", "TikTok", "Pinterest"];
+const SOCIALS = [
+  { label: "Instagram", href: "https://www.instagram.com/BIGGES_DREMO" },
+  { label: "TikTok", href: "https://www.tiktok.com/@bigg_dremo" },
+  { label: "WhatsApp", href: "https://wa.me/233557607277" },
+  { label: "Email", href: "mailto:finiselormignatus@gmail.com" },
+];
 
 export default function Footer() {
   return (
@@ -12,9 +17,9 @@ export default function Footer() {
         </div>
         <ul className="flex flex-wrap gap-x-6 gap-y-2" aria-label="Social links">
           {SOCIALS.map((s) => (
-            <li key={s}>
-              <a href="#contact" className="text-sm font-medium text-ink-2 transition-colors hover:text-primary">
-                {s}
+            <li key={s.label}>
+              <a href={s.href} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-ink-2 transition-colors hover:text-primary">
+                {s.label}
               </a>
             </li>
           ))}

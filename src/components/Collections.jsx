@@ -1,9 +1,8 @@
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowUpRight } from "@phosphor-icons/react";
 import { CATEGORIES } from "../lib/store.js";
 
 export default function Collections() {
-  const reduce = useReducedMotion();
   return (
     <section id="collections" className="mx-auto max-w-6xl scroll-mt-20 px-5 py-16 sm:px-8 md:py-24">
       <SectionHead eyebrow="Collections" title="Shop by category" />
@@ -11,9 +10,8 @@ export default function Collections() {
         {CATEGORIES.map((c, i) => (
           <motion.li
             key={c.id}
-            initial={reduce ? false : { opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-40px" }}
+            initial={false}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ type: "spring", stiffness: 220, damping: 26, delay: i * 0.06 }}
             className={i === 0 ? "col-span-2 lg:col-span-1" : ""}
           >
